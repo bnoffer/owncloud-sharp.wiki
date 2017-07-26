@@ -1,5 +1,19 @@
 Welcome to the ownCloud# wiki!
 
+### NuGet ###
+
+As of July 22nd 2017 we have made available ownCloud# and its dependancies as a NuGet package.
+
+To install ownCloud#, run the following command in the Package Manager Console:
+
+```
+Install-Package bnoffer.owncloudsharp
+```
+
+In addition you should be able to find the package in the NuGet Gallery of Visual Studio as well.
+
+This package includes everything you need including RestSharp.
+
 ### FAQ ###
 
 **Where to get RestSharp for .NET 3.5?**
